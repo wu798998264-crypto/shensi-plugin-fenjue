@@ -1,8 +1,8 @@
 {
   "name": "焚决",
-  "version": "2.0.3",
-  "sha256": "a0a2dd3f2895d34203b99a5c22b76948aed2a5c46d92dfa40ef97b30b7e86e54",
-  "sizeBytes": 1944333,
+  "version": "2.0.4",
+  "sha256": "28e9f9362968104e7355517183f1ac40e157d9cc3ded3a1b8e541cd4abad770e",
+  "sizeBytes": 1955202,
   "accessTier": "vip",
   "skills": [
     {
@@ -117,7 +117,7 @@
       "id": "manju-visual-assets",
       "name": "漫剧视觉资产与分镜提示词",
       "group": "短剧与漫剧",
-      "description": "剧本定稿后的视觉制作总入口：覆盖角色/场景/道具资产提取、真人/3D/国漫/工业角色图片资产提示词、多人物场景站位线稿图及分镜视频提示词编写。"
+      "description": "剧本定稿后的视觉制作总入口：覆盖角色/场景/道具资产提取、真人/3D/国漫/工业角色图片资产提示词、多人物场景站位线稿图及分镜视频提示词编写（内置防碎片化合卡与常规3字/秒、紧急/高频上限5字/秒弹性语速硬规）。"
     },
     {
       "id": "novel-outline-setting",
@@ -163,10 +163,10 @@
     }
   ],
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.3.zip",
-    "displayName": "焚决-Codex技能包-2.0.3.zip",
-    "sha256": "5ed682e463b4d14da49d0213a5cedcb27fbb0e6bcf52bfed3b119626b068eb65",
-    "sizeBytes": 804963,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.3/fenjue-codex-skill-2.0.3.zip"
+    "fileName": "fenjue-codex-skill-2.0.4.zip",
+    "displayName": "焚决-Codex技能包-2.0.4.zip",
+    "sha256": "e485509156319ac4e7bdb004ccebda17fc8b4af58c61f71e0cbf643aa1f06c51",
+    "sizeBytes": 806094,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.4/fenjue-codex-skill-2.0.4.zip"
   }
 }
