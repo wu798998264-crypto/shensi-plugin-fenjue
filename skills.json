@@ -1,8 +1,8 @@
 {
   "name": "焚决",
-  "version": "2.0.2",
-  "sha256": "47abd9b369d8d2c592fd9a4201f56b60a25fdc4da77d87c7efa509a1319fbf9b",
-  "sizeBytes": 1942997,
+  "version": "2.0.3",
+  "sha256": "a0a2dd3f2895d34203b99a5c22b76948aed2a5c46d92dfa40ef97b30b7e86e54",
+  "sizeBytes": 1944333,
   "accessTier": "vip",
   "skills": [
     {
@@ -99,7 +99,7 @@
       "id": "super-adaptation-director",
       "name": "超创剧情与画面脱壳改编",
       "group": "短剧与漫剧",
-      "description": "全题材通用“剧情+画面”双轮脱壳超创改编工作流（v2.0）：4行观众情绪账单、原作四层剧情与构图双黑名单、八大外显维度强制反向锁定、六大视觉引擎跨维置换、无台词结构卡连续三拍红牌检测、红队5项零硬伤门禁、神思强制有提行零粘连可拍剧本格式及红蓝军反抄袭盲审。当用户要求超创改编、深度脱钩、去调色盘抄袭、借鉴爆款但不抄结构与构图时使用。"
+      "description": "全题材通用“剧情+画面”双轮脱壳超创改编工作流（v2.1）：4行观众情绪账单、原作四层剧情与构图双黑名单、八大外显维度强制反向锁定、六大视觉引擎跨维置换、双轨黄金开局律（3秒静音停驻×5秒人声叙事定锚与VO/OS精细边界）、无台词结构卡三拍红牌检、红队5项零硬伤门禁、神思强制有提行零粘连可拍剧本格式及红蓝军反抄袭盲审。"
     },
     {
       "id": "visual-impact-director",
@@ -163,10 +163,10 @@
     }
   ],
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.2.zip",
-    "displayName": "焚决-Codex技能包-2.0.2.zip",
-    "sha256": "ef3cf2e4df52647a73948da908466a9e99368f0284325c0f3e916ede0709968f",
-    "sizeBytes": 805186,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.2/fenjue-codex-skill-2.0.2.zip"
+    "fileName": "fenjue-codex-skill-2.0.3.zip",
+    "displayName": "焚决-Codex技能包-2.0.3.zip",
+    "sha256": "5ed682e463b4d14da49d0213a5cedcb27fbb0e6bcf52bfed3b119626b068eb65",
+    "sizeBytes": 804963,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.3/fenjue-codex-skill-2.0.3.zip"
   }
 }
