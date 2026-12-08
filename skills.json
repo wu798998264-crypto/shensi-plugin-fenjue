@@ -1,8 +1,8 @@
 {
   "name": "焚决",
-  "version": "2.0.5",
-  "sha256": "7ebfc35cf37ee4e3875230b01fa351e2b2fc2d1004f4d82b287a603cfc65d0fe",
-  "sizeBytes": 1943640,
+  "version": "2.0.6",
+  "sha256": "48dfe34790f69090eabd4728509d1a4d96977886bb08703cdd41ab966f458f4c",
+  "sizeBytes": 1946388,
   "accessTier": "vip",
   "skills": [
     {
@@ -99,7 +99,7 @@
       "id": "super-video-director",
       "name": "超创导演",
       "group": "短剧与漫剧",
-      "description": "在 AI 视频导演（二）基础上升级的新一代分镜导演技能：新增整段统一的「摄像机型号」与按需标注的「逐镜焦段」控制（焦段仅在存在光学变焦或特殊焦距视觉诉求时加入，常规镜头不强制标注），内置防碎片化合卡（20–30秒紧凑承载）与弹性台词语速律（常规3字/秒、紧急/高频上限5字/秒），直接输出最长30秒一条的可拍中文视频分镜提示词。"
+      "description": "在 AI 视频导演（二）基础上升级的新一代分镜导演技能：新增整段统一的「摄像机型号」、按需标注的「逐镜焦段」控制（焦段仅在存在光学变焦或特殊焦距视觉诉求时加入，常规镜头不强制标注）与段尾紧扣剧情的「负面提示词」防违背约束，内置防碎片化合卡（20–30秒紧凑承载）与弹性台词语速律（常规3字/秒、紧急/高频上限5字/秒），直接输出最长30秒一条的可拍中文视频分镜提示词。"
     },
     {
       "id": "visual-impact-director",
@@ -163,10 +163,10 @@
     }
   ],
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.5.zip",
-    "displayName": "焚决-Codex技能包-2.0.5.zip",
-    "sha256": "969d48620a661be790a0ee2dbfdbd3e92bff0b7bdd54c85bc5321673551ec0f8",
-    "sizeBytes": 800546,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.5/fenjue-codex-skill-2.0.5.zip"
+    "fileName": "fenjue-codex-skill-2.0.6.zip",
+    "displayName": "焚决-Codex技能包-2.0.6.zip",
+    "sha256": "04ca69951b3f9039a41f1cef13512fbc072b16cd2d30df15951e79ac5f4c800f",
+    "sizeBytes": 801748,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.6/fenjue-codex-skill-2.0.6.zip"
   }
 }
