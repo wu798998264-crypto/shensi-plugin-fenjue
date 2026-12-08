@@ -1,17 +1,17 @@
-# 焚决（v2.0.4 · 防碎片化合卡 × 弹性台词语速律 × 超创双轮脱壳 v2.1）
+# 焚决（v2.0.5 · 新增超创导演 × 防碎片化合卡 × 弹性台词语速律）
 
 创作技能扩展插件（神思笔记插件包 + Codex 技能包同步分发）。神思笔记需 0.0.20 或更新版。
 
-## 本次更新亮点（v2.0.4）
+## 本次更新亮点（v2.0.5）
 
-- 升级 **`video-director-v2.md`、`manju-visual-assets` 与 `production-lines.md`**：
-  - 新增 **「生成卡防碎片化合卡铁律」**：单张视频生成卡上限 30 秒，优先在 **20–30 秒** 区间内紧凑承载连续动作与对白，严禁为了机械切镜或凑固定秒数把一场戏拆成零碎短卡；
-  - 新增 **「弹性台词语速律（常规 3 字/秒，紧急/高频上限 5 字/秒）」**：日常与情感文戏以 **约 3 字/秒** 为基准留足微表情呼吸感；遇生死危机、紧急汇报、抢白争吵、高频爆料或战斗瞬息传音可弹性提速至 **3.5–4.5 字/秒**，**绝对物理硬顶 ≤ 5.0 字/秒**（防 AI 吞字与鬼畜快进）；
-  - 修正旧模板抬头漏字（统一为 `全程不出现任何字幕，无任何BGM，可以有环境声、人声和音效。`）；
-- 完整保留 v2.0.3 的 26 项主入口技能 + 148 份完整参考（含 `super-adaptation-director` v2.1 双轨黄金开局律、`visual-impact-director` v1.0 及神思有提行格式铁律）；
-- 同步提供 **神思插件包**（`thirdparty.fenjue-2.0.4.plugin.json`）与 **Codex 技能包**（`fenjue-codex-skill-2.0.4.zip`）。
+- **移除 `super-adaptation-director`（超创剧情与画面脱壳改编）**，并同步清理技能路由与索引中的旧引用；保留 `visual-impact-director`（全篇视觉高燃点解剖与脱壳重构）并迁移其配套人眼校准样本库至 `references/visual-impact/human-eye-calibration.md`。
+- **新增 `super-video-director`（超创导演）**：
+  - 在当前 **AI 视频导演（二）**（五项结构 + 防碎片化 20–30 秒紧凑合卡 + 弹性语速 3–5 字/秒）基础上升级为六项固定结构；
+  - 新增整段统一输入项 **`[摄像机型号]`**（同一场戏/整集保持统一电影摄影机身，确保色彩科学与胶片颗粒连贯）；
+  - 新增逐镜按需输入项 **焦段控制**：**焦段只在存在光学变焦运动或特殊焦距视觉需要（超广角压迫、长焦压缩、微距、鱼眼等）时加入，常规镜头不强制标注，严禁每段硬写**；
+- 完整保留 26 项主入口技能，同步提供 **神思插件包**（`thirdparty.fenjue-2.0.5.plugin.json`）与 **Codex 技能包**（`fenjue-codex-skill-2.0.5.zip`）。
 
 ## 校验（SHA-256）
 
-- `thirdparty.fenjue-2.0.4.plugin.json`：`28e9f9362968104e7355517183f1ac40e157d9cc3ded3a1b8e541cd4abad770e`
-- `fenjue-codex-skill-2.0.4.zip`：`e485509156319ac4e7bdb004ccebda17fc8b4af58c61f71e0cbf643aa1f06c51`
+- `thirdparty.fenjue-2.0.5.plugin.json`：`7ebfc35cf37ee4e3875230b01fa351e2b2fc2d1004f4d82b287a603cfc65d0fe`
+- `fenjue-codex-skill-2.0.5.zip`：`969d48620a661be790a0ee2dbfdbd3e92bff0b7bdd54c85bc5321673551ec0f8`
