@@ -1,8 +1,8 @@
 {
     "name":  "焚决",
-    "version":  "2.0.10",
-    "sha256":  "7a6bfb351508b21400dd3916d7fac1279cb275d1f9cef466ed0e21f3eb796633",
-    "sizeBytes":  2040643,
+    "version":  "2.0.11",
+    "sha256":  "440364715d93c69e71b6b1d60c6b68083c3e98411308331984a78b3dd97c449a",
+    "sizeBytes":  2043291,
     "accessTier":  "vip",
     "skills":  [
                    {
@@ -111,7 +111,7 @@
                        "id":  "music-video-director",
                        "name":  "音乐视频导演",
                        "group":  "短剧与漫剧",
-                       "description":  "专为歌曲 MV 与音乐演唱视频打造的终极分镜导演技能（v2.1，基于超创导演升级）：采用「歌词大段集中前置 ＋ 画面区去歌词污染」音画解耦架构。①「MV 模式（默认）」默认全片不对口型、后期贴原曲，大段歌词集中置于顶部匹配情绪与节奏，分镜正文不塞歌词文字，仅对用户明确指定的句段单独标注对口型演唱；②「演唱模式」歌手全程对口型、大段歌词集中前置、空间相对固定、取消视觉母题（舞台演唱缓速克制光影并支持穿插无需对口型的场下观众反应镜；录音棚演唱优先固定机位并彻底取消动态光影）；完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词防违背防穿模约束。"
+                       "description":  "专为歌曲 MV 与音乐演唱视频打造的终极分镜导演技能（v2.2，基于超创导演升级）：采用「歌词大段集中前置 ＋ 画面区去歌词污染」音画解耦架构。①「MV 模式（默认）」默认全片不对口型、后期贴原曲，大段歌词集中置于顶部匹配情绪与节奏，仅对用户明确指定的句段单独标注对口型演唱；②「演唱模式」歌手全程对口型、大段歌词集中前置、空间相对固定、取消视觉母题（舞台缓速光影含免对口型观众反应镜；录音棚优先固定机位无动态光影）；③新增三项按需条件触发模块（常规单人场景静默跳过）：多成员团体/乐队轮唱接力（成员锚点防撞脸＋前景虚化一镜到底平滑接力＋全景合唱防嘴崩与封面定格）、多模态参考源职责隔离与舞台物理场景文字豁免；完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词约束。"
                    },
                    {
                        "id":  "visual-impact-director",
@@ -175,10 +175,10 @@
                    }
                ],
     "codexPackage":  {
-                         "fileName":  "fenjue-codex-skill-2.0.10.zip",
-                         "displayName":  "焚决-Codex技能包-2.0.10.zip",
-                         "sha256":  "f4b7d57adb01a39771f4139b072155ffab2001e97dc7e7ed687fa67d10e1ee5e",
-                         "sizeBytes":  823157,
-                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.10/fenjue-codex-skill-2.0.10.zip"
+                         "fileName":  "fenjue-codex-skill-2.0.11.zip",
+                         "displayName":  "焚决-Codex技能包-2.0.11.zip",
+                         "sha256":  "ac4c416e11106ce7a0a14d33f0c9bbc88b1a429557f6c51ccc3c7db0ad369e2d",
+                         "sizeBytes":  824270,
+                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.11/fenjue-codex-skill-2.0.11.zip"
                      }
 }
