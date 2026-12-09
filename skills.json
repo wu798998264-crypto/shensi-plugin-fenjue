@@ -1,8 +1,8 @@
 {
   "name": "焚决",
-  "version": "2.0.6",
-  "sha256": "48dfe34790f69090eabd4728509d1a4d96977886bb08703cdd41ab966f458f4c",
-  "sizeBytes": 1946388,
+  "version": "2.0.7",
+  "sha256": "9b208987340655eaf22500ff4a21d3e4e98c140bf0320f964bfb59c612f8b902",
+  "sizeBytes": 1967675,
   "accessTier": "vip",
   "skills": [
     {
@@ -102,6 +102,12 @@
       "description": "在 AI 视频导演（二）基础上升级的新一代分镜导演技能：新增整段统一的「摄像机型号」、按需标注的「逐镜焦段」控制（焦段仅在存在光学变焦或特殊焦距视觉诉求时加入，常规镜头不强制标注）与段尾紧扣剧情的「负面提示词」防违背约束，内置防碎片化合卡（20–30秒紧凑承载）与弹性台词语速律（常规3字/秒、紧急/高频上限5字/秒），直接输出最长30秒一条的可拍中文视频分镜提示词。"
     },
     {
+      "id": "music-video-director",
+      "name": "音乐视频导演",
+      "group": "短剧与漫剧",
+      "description": "专为歌曲 MV 与音乐演唱视频打造的分镜导演技能（基于超创导演改良）：支持「MV 模式」（默认后期贴原曲并穿插部分对口型音画同步，启用视觉母题与平行时空线；特例可全程不对口型纯画面设计）与「演唱模式」（全程对口型、固定空间、取消视觉母题，侧重景别运镜与演唱情绪；录音棚演唱支持固定机位并彻底取消动态光影，舞台演唱仅允许缓速克制的适当光影变化），完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词防违背约束。"
+    },
+    {
       "id": "visual-impact-director",
       "name": "全篇视觉高燃点解剖与脱壳重构",
       "group": "短剧与漫剧",
@@ -163,10 +169,10 @@
     }
   ],
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.6.zip",
-    "displayName": "焚决-Codex技能包-2.0.6.zip",
-    "sha256": "04ca69951b3f9039a41f1cef13512fbc072b16cd2d30df15951e79ac5f4c800f",
-    "sizeBytes": 801748,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.6/fenjue-codex-skill-2.0.6.zip"
+    "fileName": "fenjue-codex-skill-2.0.7.zip",
+    "displayName": "焚决-Codex技能包-2.0.7.zip",
+    "sha256": "4a734d98183f595811d04fd6ad86997a90f757eb74e04a59ba627be66ba9acc8",
+    "sizeBytes": 811254,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.7/fenjue-codex-skill-2.0.7.zip"
   }
 }
