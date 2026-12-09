@@ -1,8 +1,8 @@
 {
   "name": "焚决",
-  "version": "2.0.7",
-  "sha256": "9b208987340655eaf22500ff4a21d3e4e98c140bf0320f964bfb59c612f8b902",
-  "sizeBytes": 1967675,
+  "version": "2.0.8",
+  "sha256": "803ae31b1d9952fabae5a4b78bf5a6c634838e175e84cc486fd7c4f87f151915",
+  "sizeBytes": 1968547,
   "accessTier": "vip",
   "skills": [
     {
@@ -105,7 +105,7 @@
       "id": "music-video-director",
       "name": "音乐视频导演",
       "group": "短剧与漫剧",
-      "description": "专为歌曲 MV 与音乐演唱视频打造的分镜导演技能（基于超创导演改良）：支持「MV 模式」（默认后期贴原曲并穿插部分对口型音画同步，启用视觉母题与平行时空线；特例可全程不对口型纯画面设计）与「演唱模式」（全程对口型、固定空间、取消视觉母题，侧重景别运镜与演唱情绪；录音棚演唱支持固定机位并彻底取消动态光影，舞台演唱仅允许缓速克制的适当光影变化），完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词防违背约束。"
+      "description": "专为歌曲 MV 与音乐演唱视频打造的终极分镜导演技能（v2.0，基于超创导演升级）：①「MV 模式（默认）」默认全片不对口型、后期贴原曲，歌词按大段分入时间段匹配画面与节拍，仅对用户明确要求的句段单独标注对口型演唱；内置景别视角跃迁路线（防平庸中景）、物理动作踩拍、摄影机无遮挡通道与前景遮挡隐藏转场、视觉母题、分材质差异化反光及可选原生音乐锁定；②「演唱模式」全程对口型、固定空间、取消视觉母题（舞台缓速克制光影；录音棚优先固定机位且彻底取消动态光影）；完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词防违背约束。"
     },
     {
       "id": "visual-impact-director",
@@ -169,10 +169,10 @@
     }
   ],
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.7.zip",
-    "displayName": "焚决-Codex技能包-2.0.7.zip",
-    "sha256": "4a734d98183f595811d04fd6ad86997a90f757eb74e04a59ba627be66ba9acc8",
-    "sizeBytes": 811254,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.7/fenjue-codex-skill-2.0.7.zip"
+    "fileName": "fenjue-codex-skill-2.0.8.zip",
+    "displayName": "焚决-Codex技能包-2.0.8.zip",
+    "sha256": "436b2f9f37284f3ad0ed2532eb9b7afd6345177c3b52fda342432466a3f0a5e6",
+    "sizeBytes": 811390,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.8/fenjue-codex-skill-2.0.8.zip"
   }
 }
