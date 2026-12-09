@@ -1,8 +1,8 @@
 {
     "name":  "焚决",
-    "version":  "2.0.11",
-    "sha256":  "440364715d93c69e71b6b1d60c6b68083c3e98411308331984a78b3dd97c449a",
-    "sizeBytes":  2043291,
+    "version":  "2.0.12",
+    "sha256":  "fbff1e81423b31237cced0c6c9ee97ca14d09f586dfbfc40fd9676a9e2797ffa",
+    "sizeBytes":  2040082,
     "accessTier":  "vip",
     "skills":  [
                    {
@@ -105,7 +105,7 @@
                        "id":  "action-director",
                        "name":  "动作导演",
                        "group":  "短剧与漫剧",
-                       "description":  "通用影视级打斗戏与动作分镜提示词导演技能（不限画风，摄像机型号、画面质感与光照板块同超创导演无缝对齐）：默认启用影视动作模式（去游戏感、五步双向物理力学链、受击痛感表演、电影机位动接动剪辑、写实拟音留白与不可逆状态保持），全适配徒手格斗、冷兵器/武侠、枪战、异能物理化与巨兽机甲对抗；内置默认关闭、仅用户明确要求游戏效果时按需开启的5大游戏交互模式（横版闯关、3D动作ARPG、FPS/TPS射击、MOBA/MMORPG、格斗FTG）。"
+                       "description":  "基于「分层解耦（极简动词链时间轴 ＋ 底部全局运动打击律）」架构的通用动作与打斗分镜导演技能（不限画风，摄像机型号、纯正向画面质感与光照板块同超创导演完全对齐）：分镜正文极度精简，只写宏观短句动词链、空间单向推进、进退距离、大位移硬破坏、因果切镜与尾帧动势防过载断逻辑；所有打击感动力学沉底为全局法则统一驱动；默认影视动作模式去游戏感（钝击不凭空破衣、无BGM），内置默认关闭按需开启的5大游戏交互模式（直接套原版游戏战斗模板＋摄像机/质感）。"
                    },
                    {
                        "id":  "music-video-director",
@@ -175,10 +175,10 @@
                    }
                ],
     "codexPackage":  {
-                         "fileName":  "fenjue-codex-skill-2.0.11.zip",
-                         "displayName":  "焚决-Codex技能包-2.0.11.zip",
-                         "sha256":  "ac4c416e11106ce7a0a14d33f0c9bbc88b1a429557f6c51ccc3c7db0ad369e2d",
-                         "sizeBytes":  824270,
-                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.11/fenjue-codex-skill-2.0.11.zip"
+                         "fileName":  "fenjue-codex-skill-2.0.12.zip",
+                         "displayName":  "焚决-Codex技能包-2.0.12.zip",
+                         "sha256":  "f397a1d70b4a9aa3b0abde6f69163851d0be718d86a7925efc69f0885ab3993d",
+                         "sizeBytes":  822207,
+                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.12/fenjue-codex-skill-2.0.12.zip"
                      }
 }
