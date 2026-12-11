@@ -1,8 +1,8 @@
 {
     "name":  "焚决",
-    "version":  "2.0.13",
-    "sha256":  "363c96c4f5a5bec56d600b61232ce03afc2e2b6405405ec72222437635b28f02",
-    "sizeBytes":  2040277,
+    "version":  "2.0.14",
+    "sha256":  "762177b4d0bd90b4a8a27e5e5a02bc4ef13409faf34ff508686cc4ae56d07280",
+    "sizeBytes":  2050435,
     "accessTier":  "vip",
     "skills":  [
                    {
@@ -105,7 +105,7 @@
                        "id":  "action-director",
                        "name":  "动作导演",
                        "group":  "短剧与漫剧",
-                       "description":  "基于「分层解耦（极简动词链时间轴 ＋ 底部全局运动打击律）」架构的通用动作与打斗分镜导演技能（不限画风，摄像机型号、纯正向画面质感与光照板块同超创导演完全对齐）：分镜正文极度精简，只写宏观短句动词链、空间单向推进、进退距离、大位移硬破坏、因果切镜与尾帧动势防过载断逻辑；所有打击感动力学沉底为全局法则统一驱动；默认影视动作模式去游戏感（钝击不凭空破衣、无BGM），内置默认关闭按需开启的5大游戏交互模式（直接套原版游戏战斗模板＋摄像机/质感）。"
+                       "description":  "与超创导演光学质感及段尾独立负面提示词版式 100% 对齐的全题材高连贯动作导演技能（v4.0）：内置波段剧情推导、物理耗时核算与轻重峰值预算（Hero Hit Budget）；冲击力侧包含施力方反冲过冲（Recoil/Overshoot）、四通道同向力矢量与「零前摇命中受力后再二段劲爆发急加速弹飞」机制；视觉动效坚持「常规攻防 70% 前景干净通透、高潮冲锋与决胜点 20%–30% 按场地真实逻辑按需解锁前景视差、24mm/85mm 焦段、相机矢量耦合与 0.8 秒极速衰减」；连贯度采用「上一招收势＝下一招起势」借力链、动势半途切镜、局部特写画外握持交接与迎面投射物 Z 轴正前景锁定；支持单段省事直出（自动降级保护）与分镜首帧图＋2–5 秒短镜精剪双产线，默认影视去游戏感，5 大游戏交互模式默认关闭按需开启。"
                    },
                    {
                        "id":  "music-video-director",
@@ -175,10 +175,10 @@
                    }
                ],
     "codexPackage":  {
-                         "fileName":  "fenjue-codex-skill-2.0.13.zip",
-                         "displayName":  "焚决-Codex技能包-2.0.13.zip",
-                         "sha256":  "774157948053599a32927a6b350f536d3b9cb683749619df87a4acfb47a86e66",
-                         "sizeBytes":  822347,
-                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.13/fenjue-codex-skill-2.0.13.zip"
+                         "fileName":  "fenjue-codex-skill-2.0.14.zip",
+                         "displayName":  "焚决-Codex技能包-2.0.14.zip",
+                         "sha256":  "7e56dc97b1590a1367a2fe61ea3618df86960f0ebc6cf1bd36ae5235168b4c94",
+                         "sizeBytes":  827546,
+                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.14/fenjue-codex-skill-2.0.14.zip"
                      }
 }
