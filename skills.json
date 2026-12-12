@@ -1,8 +1,8 @@
 {
     "name":  "焚决",
-    "version":  "2.0.14",
-    "sha256":  "762177b4d0bd90b4a8a27e5e5a02bc4ef13409faf34ff508686cc4ae56d07280",
-    "sizeBytes":  2050435,
+    "version":  "2.0.15",
+    "sha256":  "f36185437b4b5c4acf3df90c34b534a4d19ce459f116f398a10cdd38d25e2684",
+    "sizeBytes":  2052261,
     "accessTier":  "vip",
     "skills":  [
                    {
@@ -111,7 +111,7 @@
                        "id":  "music-video-director",
                        "name":  "音乐视频导演",
                        "group":  "短剧与漫剧",
-                       "description":  "专为歌曲 MV 与音乐演唱视频打造的终极分镜导演技能（v2.2，基于超创导演升级）：采用「歌词大段集中前置 ＋ 画面区去歌词污染」音画解耦架构。①「MV 模式（默认）」默认全片不对口型、后期贴原曲，大段歌词集中置于顶部匹配情绪与节奏，仅对用户明确指定的句段单独标注对口型演唱；②「演唱模式」歌手全程对口型、大段歌词集中前置、空间相对固定、取消视觉母题（舞台缓速光影含免对口型观众反应镜；录音棚优先固定机位无动态光影）；③新增三项按需条件触发模块（常规单人场景静默跳过）：多成员团体/乐队轮唱接力（成员锚点防撞脸＋前景虚化一镜到底平滑接力＋全景合唱防嘴崩与封面定格）、多模态参考源职责隔离与舞台物理场景文字豁免；完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词约束。"
+                       "description":  "专为歌曲 MV 与音乐演唱视频打造的终极分镜导演技能（v2.3，基于超创导演升级）：采用「歌词大段集中前置 ＋ 画面区去歌词污染」音画解耦架构。①「MV 模式（默认）」默认全片不对口型、后期贴原曲，大段歌词集中置于顶部匹配情绪与节奏，仅对用户明确指定的句段单独标注对口型演唱；②「演唱模式」歌手全程对口型、大段歌词集中前置、空间相对固定、取消视觉母题（舞台缓速光影含免对口型观众反应镜，并强制执行「观众非同步差异化防克隆铁律」禁止全场观众机械复制完全相同的同步动作与反应；录音棚优先固定机位无动态光影）；③新增三项按需条件触发模块（常规单人场景静默跳过）：多成员团体/乐队轮唱接力（成员锚点防撞脸＋前景虚化一镜到底平滑接力＋全景合唱防嘴崩与封面定格）、多模态参考源职责隔离与舞台物理场景文字豁免；完整继承整段统一摄像机型号、按需逐镜焦段与段尾负面提示词约束。"
                    },
                    {
                        "id":  "visual-impact-director",
@@ -175,10 +175,10 @@
                    }
                ],
     "codexPackage":  {
-                         "fileName":  "fenjue-codex-skill-2.0.14.zip",
-                         "displayName":  "焚决-Codex技能包-2.0.14.zip",
-                         "sha256":  "7e56dc97b1590a1367a2fe61ea3618df86960f0ebc6cf1bd36ae5235168b4c94",
-                         "sizeBytes":  827546,
-                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.14/fenjue-codex-skill-2.0.14.zip"
+                         "fileName":  "fenjue-codex-skill-2.0.15.zip",
+                         "displayName":  "焚决-Codex技能包-2.0.15.zip",
+                         "sha256":  "48e4143b83ccb136bc6ff69c46b36ff54b967b693daead18aeef866e6ddf0d71",
+                         "sizeBytes":  828358,
+                         "downloadUrl":  "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.15/fenjue-codex-skill-2.0.15.zip"
                      }
 }
