@@ -1,63 +1,70 @@
 {
   "name": "焚决",
-  "version": "2.0.16",
-  "sha256": "9f99c7bbffc8d6c0abba16a98b8b0a06c69b394c040c661511be5cfdbc90a1e6",
-  "sizeBytes": 1998126,
+  "version": "2.0.20",
+  "sha256": "03caf5054993a1e38790a2c0fc8a0174345098cb40b08c86f4a5b6eeae09238a",
+  "sizeBytes": 1396931,
   "accessTier": "vip",
+  "codexPackage": {
+    "fileName": "fenjue-codex-skill-2.0.20.zip",
+    "displayName": "焚决-Codex技能包-2.0.20.zip",
+    "sha256": "01c79f3bb4db73cce8f1285e4a99a1232b549d3cf9b5da81214433d414e0e6ee",
+    "sizeBytes": 243631718,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.20/fenjue-codex-skill-2.0.20.zip"
+  },
   "skills": [
     {
       "id": "qilin-01",
       "name": "麒麟 · 故事创作与检查",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于故事创作与检查；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于自然叙事体系下的故事方向立项、大纲规划、正文写作、搭子修改与成稿检查。"
     },
     {
       "id": "qilin-02",
       "name": "麒麟 · 爆点时长与表达",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于爆点时长与表达；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于爆点前置、集长节奏控制与已有原文的独立表达调优。"
     },
     {
       "id": "qilin-03",
       "name": "麒麟 · 指定位置续写",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于指定位置续写；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于锁定原文前缀并在指定位置进行衔接与反转续写。"
     },
     {
       "id": "qilin-04",
       "name": "麒麟 · IP扩写与续写",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于IP扩写与续写；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于短篇 IP 扩写、13 角色总编剧规划、改编冲突处理与反转续写。"
     },
     {
       "id": "qilin-05",
       "name": "麒麟 · 表达与格式转换",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于表达与格式转换；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于剧本转小说、章节边界识别及对白动作格式转换。"
     },
     {
       "id": "qilin-06",
       "name": "麒麟 · 续篇与整稿搭子",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于续篇与整稿搭子；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于已有短篇的续篇方案构思、整稿搭子协作与原文保护。"
     },
     {
       "id": "qilin-07",
       "name": "麒麟 · 原文诊断",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于原文诊断；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于对已有原文做只读诊断、放大优点、改正缺点及剧本医生连续性逻辑审查。"
     },
     {
       "id": "qilin-08",
       "name": "麒麟 · 短篇优化与逻辑",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于短篇优化与逻辑；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于短篇优化方案讨论与全文跨章大小逻辑只读校对。"
     },
     {
       "id": "qilin-09",
       "name": "麒麟 · 长篇编辑",
       "group": "麒麟创作",
-      "description": "仅当前任务选择麒麟方法时用于长篇编辑；按当前阶段使用。"
+      "description": "仅在用户选择麒麟方法时使用，用于长篇小说的分段分析、讨论、优化与逻辑自检编辑。"
     },
     {
       "id": "qilin-10",
@@ -172,13 +179,12 @@
       "name": "短视频剧情剧本",
       "group": "自媒体与短视频",
       "description": "单条剧情短视频、连续剧情号、AI剧情短片与荒诞反差纪录片解说脚本的创作引导、编剧与自检统一入口；与60-100集连续短剧明确隔离。"
+    },
+    {
+      "id": "chushou",
+      "name": "触手",
+      "group": "素材处理",
+      "description": "按需使用神思内置触手完成短剧搜索、选集下载、转写和素材处理。"
     }
-  ],
-  "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.16.zip",
-    "displayName": "焚决-Codex技能包-2.0.16.zip",
-    "sha256": "06259315a1db716e873c3c9a5d1c10051673349119b14d049257a782b44d3750",
-    "sizeBytes": 827208,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.16/fenjue-codex-skill-2.0.16.zip"
-  }
+  ]
 }
