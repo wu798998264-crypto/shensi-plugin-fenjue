@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.0.20",
-  "sha256": "03caf5054993a1e38790a2c0fc8a0174345098cb40b08c86f4a5b6eeae09238a",
-  "sizeBytes": 1396931,
+  "version": "2.0.21",
+  "sha256": "09e3ff830ad143d1780ab55349d47bb3097547d0deb5279e2f5149e1436235f4",
+  "sizeBytes": 1367380,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.20.zip",
-    "displayName": "焚决-Codex技能包-2.0.20.zip",
-    "sha256": "01c79f3bb4db73cce8f1285e4a99a1232b549d3cf9b5da81214433d414e0e6ee",
-    "sizeBytes": 243631718,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.20/fenjue-codex-skill-2.0.20.zip"
+    "fileName": "fenjue-codex-skill-2.0.21.zip",
+    "displayName": "焚决-Codex技能包-2.0.21.zip",
+    "sha256": "79f00ed33add36dbc4b77349dfcf9a9b6eae3c83a0beadb1458806c137a0a8dd",
+    "sizeBytes": 243619937,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.21/fenjue-codex-skill-2.0.21.zip"
   },
   "skills": [
     {
@@ -133,10 +133,10 @@
       "description": "短剧与漫剧全集大纲、逐集大纲、原创/小说改编/对标重构正文及多集连续性的统一质量审核闸门；轻必读防超时，按来源按需加载专项自检清单。"
     },
     {
-      "id": "manju-visual-assets",
-      "name": "漫剧视觉资产与分镜提示词",
+      "id": "super-asset-director",
+      "name": "超创资产skill",
       "group": "短剧与漫剧",
-      "description": "剧本定稿后的视觉制作总入口：覆盖角色/场景/道具资产提取、真人/3D/国漫/工业角色图片资产提示词、多人物场景站位线稿图及分镜视频提示词编写（内置防碎片化合卡与常规3字/秒、紧急/高频上限5字/秒弹性语速硬规）。"
+      "description": "无风格限制的全能视觉资产提示词生成导演：覆盖人物定妆照、16:9中性灰三视图、核心道具多视图、纯环境场景设定图、功能性概念图（剧情插画/关键帧/剧情分镜预演/海报设计）及按需站位线稿图；内置无上限五维动态质感引擎（3D高频分3D概念建模与3D国漫，覆全谱系风格）、影视对标双写具象拆解与机甲金属/宝石晶体/粒子流体特效专项强化。"
     },
     {
       "id": "novel-outline-setting",
