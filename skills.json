@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.0.23",
-  "sha256": "09f61e0aae53508588e9e9b8ff4a6f51f9ed3aa8c9918fd2926cece8b107ea0c",
-  "sizeBytes": 1371557,
+  "version": "2.1.0",
+  "sha256": "e8e1f395e90df3319834cd2d13878cfc1560c4da0a4ce1d24576404fee11da1d",
+  "sizeBytes": 973223,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.0.23.zip",
-    "displayName": "焚决-Codex技能包-2.0.23.zip",
-    "sha256": "41b043d13e4bfc7ebbd0dbc139b87b218d72779ad504b5909575211ca3295192",
-    "sizeBytes": 243621843,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.0.23/fenjue-codex-skill-2.0.23.zip"
+    "fileName": "fenjue-codex-skill-2.1.0.zip",
+    "displayName": "焚决-Codex技能包-2.1.0.zip",
+    "sha256": "c26cd79e08a78afc39f5652e9e145384a9fccfeaa86855830b903202e8bcc63f",
+    "sizeBytes": 243440140,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.0/fenjue-codex-skill-2.1.0.zip"
   },
   "skills": [
     {
@@ -85,22 +85,10 @@
       "description": "目标不明确或需要组合多阶段创作时，按任务类型和素材来源路由至唯一主技能；已明确技能时可直接调用目标技能。"
     },
     {
-      "id": "short-drama-original",
-      "name": "短剧原创创作",
+      "id": "short-drama-script",
+      "name": "短剧与漫剧剧本全流程",
       "group": "短剧与漫剧",
-      "description": "从零原创中文短剧、漫剧前置剧本或AI仿真人剧本：覆盖创意立项、故事发动机、剧本设定与长记忆、双层大纲（全集长线期待五项+单集十要素闭环）及正式分场剧本。"
-    },
-    {
-      "id": "short-drama-novel-adapt",
-      "name": "短剧小说改编",
-      "group": "短剧与漫剧",
-      "description": "将已有小说正文、章节、大纲或原著素材忠实改编为短剧或漫剧前置剧本：覆盖原著剧情颗粒拆解、删改损耗检查、双层大纲（保核心看点防丢西瓜捡芝麻）与正式分场剧本。"
-    },
-    {
-      "id": "short-drama-benchmark-rewrite",
-      "name": "短剧对标仿写与重构",
-      "group": "短剧与漫剧",
-      "description": "以爆款短剧样本、参考剧或原片视频为对标，完成逐镜观察、视频逆推剧本、爆款机制拆解、剧情功能对位重构（L1-L3）、男频漫剧仿写及独立新剧大纲与分集剧本创作。"
+      "description": "原创、小说改编、爆款对标三路分流的短剧与漫剧剧本全流程：保留既有剧本正文格式，共用一本记忆解决 60–100 集跨集连续性，内置 4 问只读诊断审核。"
     },
     {
       "id": "super-video-director",
@@ -127,28 +115,16 @@
       "description": "全题材通用的视觉高燃点专项导演技能：按内容特征自动判定启用（动作打斗、技能对轰、觉醒变身、奇观降临、规则惊悚或情感视觉核爆），对全篇高燃点做七大视听动力学解剖、6寸手机小屏5项硬物理压测、构图引擎脱壳置换、AI防塑料感过滤及关键帧AB人眼校准。"
     },
     {
-      "id": "short-drama-review",
-      "name": "短剧大纲与剧本审核",
-      "group": "短剧与漫剧",
-      "description": "短剧与漫剧全集大纲、逐集大纲、原创/小说改编/对标重构正文及多集连续性的统一质量审核闸门；轻必读防超时，按来源按需加载专项自检清单。"
-    },
-    {
       "id": "super-asset-director",
       "name": "超创资产skill",
       "group": "短剧与漫剧",
       "description": "无风格限制的全能视觉资产提示词生成导演：覆盖人物定妆照、16:9中性灰三视图、核心道具多视图、纯环境场景设定图、功能性概念图（剧情插画/关键帧/剧情分镜预演/海报设计）及按需站位线稿图；内置无上限五维动态质感引擎（3D高频分3D概念建模与3D国漫，覆全谱系风格）、影视对标双写具象拆解与视觉重点材质通用强化（任意物体按画面重要性判断）。"
     },
     {
-      "id": "novel-outline-setting",
-      "name": "小说大纲与设定规划",
-      "group": "小说创作",
-      "description": "长篇小说立项创作引导、世界观与人物设定包、全书总纲、卷纲/阶段规划、单章章纲与信息释放总序的独立规划主笔；整合细分题材理论为按需参考。"
-    },
-    {
       "id": "novel-long-writing",
-      "name": "长篇小说正文创作",
+      "name": "长篇小说全流程创作",
       "group": "小说创作",
-      "description": "长篇网文与中文小说的正式正文写作、续写、扩写与场景细化主笔；内置三视角信息权限防泄底、连续状态承接、人物/关系压力推进与去AI味护栏。"
+      "description": "长篇小说立项设定、卷纲章纲、正文写作、续写改写与写后只读自检的一体化主笔；内置共用「一本记忆」协议，只管读者体验、不数数。"
     },
     {
       "id": "novel-short-story",
@@ -160,7 +136,7 @@
       "id": "novel-review",
       "name": "小说质量审核",
       "group": "小说创作",
-      "description": "长篇与短篇小说的统一审稿与质量自检入口：先自动判定章节类型，再按需二选一加载“强剧情自检”或“常规推进自检”，杜绝双清单同时加载导致超时。"
+      "description": "长篇与短篇小说的只读诊断审核专家：只指出因果、人设、连续性、信息权限与阅读出戏问题并给最小修改建议；不打分、不一票否决、不越权改稿，允许短篇闭合结局与长篇过渡章。"
     },
     {
       "id": "novel-research-packaging",
