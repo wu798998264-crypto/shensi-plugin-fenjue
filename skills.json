@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.1.1",
-  "sha256": "ffbc325f1ee3b78d15129db0faa6f93f7a4766596be44a9e168fca9684743458",
-  "sizeBytes": 977824,
+  "version": "2.1.2",
+  "sha256": "0845ff173ce4502430c23f6bc7ac933d3a2fa04fadfe823896fc682550d9ae35",
+  "sizeBytes": 987161,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.1.1.zip",
-    "displayName": "焚决-Codex技能包-2.1.1.zip",
-    "sha256": "74bcca604edc968b322ff294a2d2fd91773bb5a1e8141d8f13e4e804d5b6075f",
-    "sizeBytes": 243442545,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.1/fenjue-codex-skill-2.1.1.zip"
+    "fileName": "fenjue-codex-skill-2.1.2.zip",
+    "displayName": "焚决-Codex技能包-2.1.2.zip",
+    "sha256": "bf95c2831a4c2dae2266ada9c611588df52d0fefb0795eb4fe7ecd5c1ce1da2a",
+    "sizeBytes": 243449740,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.2/fenjue-codex-skill-2.1.2.zip"
   },
   "skills": [
     {
@@ -148,13 +148,25 @@
       "id": "wechat-article",
       "name": "公众号文章创作",
       "group": "自媒体与短视频",
-      "description": "微信公众号深度文章、推文创作引导、另类科普与小黑怪诞风格正文配图的统一入口；正文写作与配图提示词按需分阶段加载。"
+      "description": "4步大框架与活人视角毛边法则驱动的公众号观点文、叙事特稿与另类科普创作，去排比节拍器与公文腔，按需启用5招高级趣味工具箱。"
+    },
+    {
+      "id": "wechat-illustration",
+      "name": "公众号配图",
+      "group": "自媒体与短视频",
+      "description": "原小黑怪诞正文配图独立升级：16:9纯白极简手绘概念隐喻解释图提示词与QA迭代，强调小黑核心动作、原创隐喻三步法与克制四色标注。"
     },
     {
       "id": "short-video-script",
-      "name": "短视频剧情剧本",
+      "name": "剧情类短视频",
       "group": "自媒体与短视频",
-      "description": "单条剧情短视频、连续剧情号、AI剧情短片与荒诞反差纪录片解说脚本的创作引导、编剧与自检统一入口；与60-100集连续短剧明确隔离。"
+      "description": "30–90秒剧情类短视频总入口：内置视听活人感冷幽默法则与可拍脚本格式，按需单挂剧情冷面反转、一人分饰多角、无厘头大脑洞三大独立风格胶囊。"
+    },
+    {
+      "id": "absurd-documentary",
+      "name": "荒诞纪录片解说",
+      "group": "自媒体与短视频",
+      "description": "冷面高密度反转的荒诞纪录片口播解说创作：保留事实边界、5步解说单元、10大喜剧引擎与16条原版案例库，强化大白话口播、极速断崖节拍与野路子脑洞。"
     },
     {
       "id": "chushou",
