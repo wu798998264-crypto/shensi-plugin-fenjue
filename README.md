@@ -1,8 +1,8 @@
-# 焚决 v2.0.25
+# 焚决 v2.0.24
 
 保留全部 29 项有效创作与素材入口，神思笔记 0.0.20 及更新版使用扩展插件包，Codex 使用技能压缩包。
 
-## 本次核心升级（v2.0.25）
+## 本次核心升级（v2.0.24）
 
 - **超创资产skill v1.1 · 精简优先级输出**：每条资产提示词改为「两层输出」——200～400 字按优先级排序的【核心提示词】（画幅主体构图 → 光影画面结果 → 风格对标 → 1～2 个关键材质）+ 可选【扩展细节】；新增镜头尺度门禁（远景只写轮廓光泽颜色、中景 2～3 层、特写/三视图/道具 3～5 层）、术语转画面结果对照（清洗明暗比/ACES/16bit/路径追踪等安慰剂术语）、强名词偏移检查（哥特/楔形/武士/名作物件）与负面词精简（≤8 条、不点名作品）。
 - **全新整合「超创资产skill（`super-asset-director`）」**：合并取代原 `manju-visual-assets` 下 5 份碎片化图片资产文档（`asset-prompts.md`、`asset-prompts-3d.md`、`manju-image-assets.md`、`industrial-character.md`、`guoman-scene.md`）并剔除老版分镜残留 `video-director-v2.md`，完整保留多人物站位线稿 `blocking-sketch.md`。
@@ -13,5 +13,5 @@
 
 ## SHA-256
 
-- `thirdparty.fenjue-2.0.25.plugin.json`　`027bd7aa4723db76bdf8adfc592548db8177b08039d81ec592b6a71f9d98c66b`
-- `fenjue-codex-skill-2.0.25.zip`　`8fd8869c8c0fd5127e43e2a8bd676c1fafdbaf5ea5c0cf9ac5a123caf07b37ce`
+- `thirdparty.fenjue-2.0.24.plugin.json`　`6fdb68864eba3a49f3ab8910229ef9a8ca16834e002fa77304530e341e0ddd95`
+- `fenjue-codex-skill-2.0.24.zip`　`ae5e19fe1a53041fab5882feb571e00b8a04d7c6c4fc1c7b87feed5bf8b27522`
