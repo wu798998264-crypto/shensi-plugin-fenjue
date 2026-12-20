@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.1.2",
-  "sha256": "0845ff173ce4502430c23f6bc7ac933d3a2fa04fadfe823896fc682550d9ae35",
-  "sizeBytes": 987161,
+  "version": "2.1.3",
+  "sha256": "92d132f3852bb4dc5fe98459b2606fc1d9d5d74099023d15c58325d5eec28bbb",
+  "sizeBytes": 1004890,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.1.2.zip",
-    "displayName": "焚决-Codex技能包-2.1.2.zip",
-    "sha256": "bf95c2831a4c2dae2266ada9c611588df52d0fefb0795eb4fe7ecd5c1ce1da2a",
-    "sizeBytes": 243449740,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.2/fenjue-codex-skill-2.1.2.zip"
+    "fileName": "fenjue-codex-skill-2.1.3.zip",
+    "displayName": "焚决-Codex技能包-2.1.3.zip",
+    "sha256": "f727191ce5f2ab5d659c48b0a7ed39facf6e1f1e0deabe4c02f9b70f4f2d2e0e",
+    "sizeBytes": 243457259,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.3/fenjue-codex-skill-2.1.3.zip"
   },
   "skills": [
     {
@@ -118,7 +118,7 @@
       "id": "super-asset-director",
       "name": "超创资产skill",
       "group": "短剧与漫剧",
-      "description": "无风格限制的全能视觉资产提示词生成导演：覆盖人物定妆照、16:9中性灰三视图、核心道具多视图、纯环境场景设定图、功能性概念图（剧情插画/关键帧/剧情分镜预演/海报设计）及按需站位线稿图；内置无上限五维动态质感引擎（3D高频分3D概念建模与3D国漫，覆全谱系风格）、影视对标双写具象拆解与视觉重点材质通用强化（任意物体按画面重要性判断）。"
+      "description": "无风格限制的全能视觉资产提示词生成导演（v1.2）：覆盖一段式高定人物定妆照、16:9中性灰三视图、核心道具多视图、纯环境场景设定图、功能性概念图（剧情插画/关键帧/剧情分镜预演/海报设计）及按需站位线稿图；内置无上限五维动态质感引擎、双轨光学滤镜引擎（工业蓝图轨 × 浓郁深邃电影负片轨）、隐形高定参考帧法则、影视对标双写具象拆解与视觉重点材质通用强化。"
     },
     {
       "id": "novel-long-writing",
