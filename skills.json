@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.1.6",
-  "sha256": "ad754ff0d249bb29c29885cad2b7f66d18872c405efaa42a3c102db1df4eb1b1",
-  "sizeBytes": 1005217,
+  "version": "2.1.7",
+  "sha256": "e4cafb0ad3bfc2ff7362a5bdde25b7b481e42cb17b7b36a0eb1daaede48bcfc9",
+  "sizeBytes": 992421,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.1.6.zip",
-    "displayName": "焚决-Codex技能包-2.1.6.zip",
-    "sha256": "22f7c0104900d704ac4603c179c0d19a74d1a50f7db8af51f362253c369308d4",
-    "sizeBytes": 243457030,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.6/fenjue-codex-skill-2.1.6.zip"
+    "fileName": "fenjue-codex-skill-2.1.7.zip",
+    "displayName": "焚决-Codex技能包-2.1.7.zip",
+    "sha256": "9646594c8e74ca7b3d144682ecaa3df5d7bc5fc8ef69fe268e477fda19686546",
+    "sizeBytes": 243450057,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.7/fenjue-codex-skill-2.1.7.zip"
   },
   "skills": [
     {
@@ -100,7 +100,7 @@
       "id": "action-director",
       "name": "动作导演",
       "group": "短剧与漫剧",
-      "description": "动作导演 v5.0。按剧情结果编排影视动作与动画，继承超创同场摄像机、色调和光照。支持单段、首帧与分镜精剪。游戏美术独立于玩法，实机和实机衔接短演出按要求启用，纯过场按叙事处理。"
+      "description": "动作导演 v6.0（大道至简结构化版）。采用与超创导演同源的 7/8 栏声画合一骨架与 3 条底层物理原则，最大限度释放大模型原生电影镜头感与动作想象力，将高燃打斗、多回合交锋、巨物动作、多图/视频复刻及按需游戏实机转为可直接投喂 Seedance 等视频模型的中文分镜提示词。"
     },
     {
       "id": "music-video-director",
