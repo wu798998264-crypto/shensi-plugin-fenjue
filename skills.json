@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.1.8",
-  "sha256": "b79eb70a203e44dd47cae8ac7a971e50bdd3f5ba5d466896717f8c8e18e8370f",
-  "sizeBytes": 998318,
+  "version": "2.1.9",
+  "sha256": "3ed850d153c60661dbecde135d286da4f06964b838a2b6d70607868a89567a1a",
+  "sizeBytes": 998455,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.1.8.zip",
-    "displayName": "焚决-Codex技能包-2.1.8.zip",
-    "sha256": "57b73136fe08ca355d3c460bbab9aeffb7f09b3ac628f570e4f018b62feef1cc",
-    "sizeBytes": 243453827,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.8/fenjue-codex-skill-2.1.8.zip"
+    "fileName": "fenjue-codex-skill-2.1.9.zip",
+    "displayName": "焚决-Codex技能包-2.1.9.zip",
+    "sha256": "19d66de3602c91158f93a92d09495d1c6fd803b9bccc5bfaec5c63d535462a8c",
+    "sizeBytes": 243453777,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.9/fenjue-codex-skill-2.1.9.zip"
   },
   "skills": [
     {
