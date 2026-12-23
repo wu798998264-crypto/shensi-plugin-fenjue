@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.1.10",
-  "sha256": "cd9852c6aa655a65dc9e979759faa8cda35f602c085266657c2c3184d36432d6",
-  "sizeBytes": 1016293,
+  "version": "2.1.11",
+  "sha256": "f8fb8198cd91225f7b309134bddde76871fd96f9156aad615a4314083fae72bd",
+  "sizeBytes": 1017442,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.1.10.zip",
-    "displayName": "焚决-Codex技能包-2.1.10.zip",
-    "sha256": "089d518cc49cfea52231fc2e1f4b3156023b59302f83afea3faaec78c51fd3e8",
-    "sizeBytes": 243461990,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.10/fenjue-codex-skill-2.1.10.zip"
+    "fileName": "fenjue-codex-skill-2.1.11.zip",
+    "displayName": "焚决-Codex技能包-2.1.11.zip",
+    "sha256": "250cbbc4af66ece738b6f20033437e8823c43a64ec6037246707f58b35eab21a",
+    "sizeBytes": 243462565,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.1.11/fenjue-codex-skill-2.1.11.zip"
   },
   "skills": [
     {
@@ -106,7 +106,7 @@
       "id": "action-director",
       "name": "动作导演",
       "group": "短剧与漫剧",
-      "description": "动作导演 v6.0（大道至简结构化版）。采用与超创导演同源的 7/8 栏声画合一骨架与 3 条底层物理原则，高密度快打优先 15–30 秒精段防糊乱、中低密度连续动作与大场面单条最长支持 45 秒（适配 wan 等长时视频模型，兼容 Seedance 等主流视频模型），内置纯正向画面表达与按需连贯动作长镜规则，最大限度释放大模型原生电影镜头感与动作想象力。"
+      "description": "动作导演 v6.0（大道至简结构化版）。采用与超创导演同源的 7/8 栏声画合一骨架与 3 条底层物理原则，默认不标逐镜时间戳、以物理快慢反差精准控速（复刻原片/卡节拍/含长台词/工具需按秒读取时按需标注），高密度快打优先 15–30 秒精段防糊乱、中低密度连续动作与大场面单条最长支持 45 秒（适配 wan 等长时视频模型，兼容 Seedance 等主流视频模型），内置纯正向画面表达与按需连贯动作长镜规则，最大限度释放大模型原生电影镜头感与动作想象力。"
     },
     {
       "id": "music-video-director",
