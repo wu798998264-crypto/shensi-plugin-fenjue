@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.4.1",
-  "sha256": "c7492090f2d653372a79f9f7980beac7255de1f050c8c55ff8aa1fe7f402a527",
-  "sizeBytes": 994551,
+  "version": "2.4.2",
+  "sha256": "0edfddfdf7dc4322924662d309c7b70e955ac0fefd130b703d9c998d91ee9c31",
+  "sizeBytes": 997101,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.4.1.zip",
-    "displayName": "焚决-Codex技能包-2.4.1.zip",
-    "sha256": "5275d5befff9afa401e12f8982816a4f8b5e23e524db5e7e6fd8bd89dffcef40",
-    "sizeBytes": 243457426,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.4.1/fenjue-codex-skill-2.4.1.zip"
+    "fileName": "fenjue-codex-skill-2.4.2.zip",
+    "displayName": "焚决-Codex技能包-2.4.2.zip",
+    "sha256": "134efd4502ebc7dfa75cd11c9601070b24171b37d6fad2e23ed7605015c423d2",
+    "sizeBytes": 243458773,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.4.2/fenjue-codex-skill-2.4.2.zip"
   },
   "skills": [
     {
@@ -106,7 +106,7 @@
       "id": "action-director",
       "name": "动作导演",
       "group": "短剧与漫剧",
-      "description": "动作导演 v6.1。采用与超创同源的极简四栏声画合一骨架（不设静态初始空间栏，允许开场即切入高速惯性）与 3 条底层物理原则，生成高燃打斗、巨物交锋与按需游戏实机中文视频分镜提示词。默认不标逐镜时间戳、以物理快慢反差控速，高密度快打推荐 15–30 秒精段，连续动作与大场面最长支持 45 秒；文武交替短冲突交超创导演。"
+      "description": "动作导演 v6.2。采用与超创同源的极简四栏声画合一骨架（不设静态初始空间栏，允许开场即切入高速惯性）与 3 条底层物理原则，生成高燃打斗、巨物交锋与按需游戏实机中文视频分镜提示词。默认不标逐镜时间戳、以物理快慢反差控速，高密度快打推荐 15–30 秒精段，连续动作与大场面最长支持 45 秒；文武交替短冲突交超创导演。"
     },
     {
       "id": "music-video-director",
