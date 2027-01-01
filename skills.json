@@ -1,15 +1,15 @@
 {
   "name": "焚决",
-  "version": "2.4.2",
-  "sha256": "0edfddfdf7dc4322924662d309c7b70e955ac0fefd130b703d9c998d91ee9c31",
-  "sizeBytes": 997101,
+  "version": "2.4.3",
+  "sha256": "5319c874ae6f7a7ee3d6aa2473e4692cb69bc4eb3c9a19457ef2fd31d4ea3910",
+  "sizeBytes": 999028,
   "accessTier": "vip",
   "codexPackage": {
-    "fileName": "fenjue-codex-skill-2.4.2.zip",
-    "displayName": "焚决-Codex技能包-2.4.2.zip",
-    "sha256": "134efd4502ebc7dfa75cd11c9601070b24171b37d6fad2e23ed7605015c423d2",
-    "sizeBytes": 243458773,
-    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.4.2/fenjue-codex-skill-2.4.2.zip"
+    "fileName": "fenjue-codex-skill-2.4.3.zip",
+    "displayName": "焚决-Codex技能包-2.4.3.zip",
+    "sha256": "a0b48ab676523bbca5910d0e4b778aa7a7e25c53d64499c5922fb3b3ac739640",
+    "sizeBytes": 243460444,
+    "downloadUrl": "https://github.com/wu798998264-crypto/shensi-plugin-fenjue/releases/download/plugin-thirdparty.fenjue-v2.4.3/fenjue-codex-skill-2.4.3.zip"
   },
   "skills": [
     {
@@ -112,7 +112,7 @@
       "id": "music-video-director",
       "name": "音乐视频导演",
       "group": "短剧与漫剧",
-      "description": "音乐视频导演 v2.9。采用音画解耦极简五栏结构（歌曲与歌词锚点/模式与空间设定/画面质感/光照效果/画面内容）生成歌曲 MV 与舞台/录音棚演唱中文视频分镜提示词。支持 5 情景顶部声明精准分流、纯背影防拧头、4 类精确镜头标签、双模型时长区间（Seedance 上限 30.0 秒 / wan 上限 45.0 秒）及切镜 B 方案。"
+      "description": "音乐视频导演 v2.10。采用音画解耦极简五栏结构（歌曲与歌词锚点/模式与空间设定/画面质感/光照效果/画面内容）生成歌曲 MV 与舞台/录音棚演唱中文视频分镜提示词。支持 5 情景顶部声明精准分流、挂原曲歌词唯置顶栏/画面纯描写、全局转场意图一致、高速运镜与长卡稳口型护栏、纯背影防拧头、4 类精确镜头标签、双模型时长区间（Seedance 上限 30.0 秒 / wan 上限 45.0 秒）及切镜 B 方案。"
     },
     {
       "id": "visual-impact-director",
